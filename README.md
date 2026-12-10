@@ -3,11 +3,6 @@
 
 ### Smart Queue & Appointment Management Platform
 
-WaitWise is a smart queue and appointment management platform designed to reduce physical waiting time and improve the customer experience for businesses.
-
-Instead of customers physically waiting in long queues, WaitWise allows them to discover businesses, book appointments, join queues, monitor their position, receive estimated waiting times, and get notified when their turn is approaching.
-
-For businesses, WaitWise provides tools to manage appointments, organize customer queues, monitor daily activity, and gain insights through dashboards.
 
 
 

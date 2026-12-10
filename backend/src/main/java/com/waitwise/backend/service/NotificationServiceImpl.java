@@ -104,9 +104,7 @@ public class NotificationServiceImpl implements NotificationService {
     }
 
 
-    // =========================
-    // CURRENT USER
-    // =========================
+
 
     private User getCurrentUser() {
 

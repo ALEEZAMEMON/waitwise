@@ -12,8 +12,11 @@ backend/.mvn/
 frontend/node_modules/
 frontend/dist/
 
-# Environment
+# Environment files
 .env
+.env.*
+*.env
+!.env.example
 
 # Logs
 *.log

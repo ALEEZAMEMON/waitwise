@@ -10,19 +10,13 @@ function Navbar() {
 
             <nav className="nav-links">
                 <Link to="/">Home</Link>
+                <Link to="/businesses">Businesses</Link>
                 <a href="/#features">Features</a>
-                <a href="/#how-it-works">How It Works</a>
-                <a href="/#about">About</a>
             </nav>
 
             <div className="nav-actions">
-                <Link to="/login" className="login-link">
-                    Log In
-                </Link>
-
-                <Link to="/register" className="signup-btn">
-                    Get Started
-                </Link>
+                <Link to="/login" className="login-link">Log In</Link>
+                <Link to="/register" className="signup-btn">Get Started</Link>
             </div>
         </header>
     );

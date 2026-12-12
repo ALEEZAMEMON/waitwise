@@ -199,3 +199,16 @@
     font-size: 28px;
   }
 }
+
+.page-placeholder {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8fafc;
+  color: #102a43;
+}
+
+.page-placeholder h1 {
+  font-size: 36px;
+}

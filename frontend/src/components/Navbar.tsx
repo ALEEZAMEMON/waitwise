@@ -1,21 +1,28 @@
 
+import { Link } from "react-router-dom";
+
 function Navbar() {
     return (
         <header className="navbar">
-            <a href="/" className="logo">
+            <Link to="/" className="logo">
                 Wait<span>Wise</span>
-            </a>
+            </Link>
 
             <nav className="nav-links">
-                <a href="#home">Home</a>
-                <a href="#features">Features</a>
-                <a href="#how-it-works">How It Works</a>
-                <a href="#about">About</a>
+                <Link to="/">Home</Link>
+                <a href="/#features">Features</a>
+                <a href="/#how-it-works">How It Works</a>
+                <a href="/#about">About</a>
             </nav>
 
             <div className="nav-actions">
-                <a href="/login" className="login-link">Log In</a>
-                <a href="/register" className="signup-btn">Get Started</a>
+                <Link to="/login" className="login-link">
+                    Log In
+                </Link>
+
+                <Link to="/register" className="signup-btn">
+                    Get Started
+                </Link>
             </div>
         </header>
     );
